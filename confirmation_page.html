@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+<title>Thank You – The Tailored Closet & PremierGarage of Greater Washington DC</title>
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background: #f2f2f2;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+
+  /* ── Header ── */
+  .header {
+    width: 100%;
+    background: #000;
+    padding: 14px 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .header img {
+    max-height: 72px;
+    max-width: 90%;
+    object-fit: contain;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    margin-top: 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 0 20px;
+    text-align: center;
+  }
+  .check-circle {
+    width: 68px;
+    height: 68px;
+    border-radius: 50%;
+    background: #e8f5ee;
+    border: 2px solid #4caf7d;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+  }
+  .check-circle svg { width: 34px; height: 34px; }
+  .hero h1 {
+    font-size: clamp(18px, 4vw, 26px);
+    font-weight: 700;
+    color: #1a3a5c;
+    line-height: 1.35;
+    max-width: 580px;
+  }
+  .hero .subtitle {
+    font-size: clamp(13px, 3vw, 15px);
+    color: #555;
+    max-width: 500px;
+    line-height: 1.6;
+  }
+
+  /* ── Card ── */
+  .card {
+    background: #fff;
+    border-radius: 14px;
+    border: 1px solid #dde3ea;
+    width: calc(100% - 32px);
+    max-width: 620px;
+    margin: 28px auto 0;
+    padding: clamp(20px, 5vw, 36px) clamp(18px, 5vw, 36px);
+    box-shadow: 0 2px 14px rgba(0,0,0,0.07);
+  }
+
+  /* ── Steps ── */
+  .steps { display: flex; flex-direction: column; }
+  .step {
+    display: flex;
+    gap: 14px;
+    padding-bottom: 24px;
+  }
+  .step:last-child { padding-bottom: 0; }
+  .step-left {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    flex-shrink: 0;
+  }
+  .step-num {
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: #1a3a5c;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .step-line {
+    width: 2px;
+    flex: 1;
+    background: #dde3ea;
+    margin-top: 5px;
+    min-height: 20px;
+  }
+  .step:last-child .step-line { display: none; }
+  .step-body { padding-top: 4px; }
+  .step-body h3 {
+    font-size: clamp(13px, 3.5vw, 15px);
+    font-weight: 700;
+    color: #1a3a5c;
+    margin-bottom: 4px;
+  }
+  .step-body p {
+    font-size: clamp(13px, 3vw, 14px);
+    color: #444;
+    line-height: 1.65;
+  }
+
+  /* ── Deposit box ── */
+  .deposit-box {
+    background: #f0f5fb;
+    border: 1px solid #b8d0e8;
+    border-radius: 10px;
+    padding: clamp(16px, 4vw, 22px);
+    margin-top: 26px;
+  }
+  .deposit-box h2 {
+    font-size: clamp(15px, 4vw, 17px);
+    font-weight: 700;
+    color: #1a3a5c;
+    margin-bottom: 10px;
+  }
+  .deposit-box .placeholder-note {
+    font-size: 13px;
+    color: #888;
+    font-style: italic;
+    background: #fff8e0;
+    border: 1px dashed #e0c96e;
+    border-radius: 6px;
+    padding: 10px 14px;
+    margin-bottom: 16px;
+    line-height: 1.5;
+  }
+  .deposit-box p {
+    font-size: clamp(13px, 3vw, 14px);
+    color: #444;
+    line-height: 1.65;
+    margin-bottom: 18px;
+  }
+  .pay-btn {
+    display: block;
+    background: #7a92a8;
+    color: #fff;
+    font-size: clamp(15px, 4vw, 17px);
+    font-weight: 700;
+    padding: 16px 24px;
+    border-radius: 9px;
+    text-decoration: none;
+    letter-spacing: 0.02em;
+    text-align: center;
+    width: 100%;
+    transition: background 0.2s, transform 0.1s;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .pay-btn:hover { background: #647f96; }
+  .pay-btn:active { transform: scale(0.98); background: #536b80; }
+
+  /* ── Footer ── */
+  .footer {
+    margin: 32px auto 36px;
+    text-align: center;
+    font-size: clamp(12px, 3vw, 13px);
+    color: #888;
+    max-width: 500px;
+    padding: 0 20px;
+    line-height: 1.7;
+  }
+  .footer strong { color: #1a3a5c; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <img src="https://improveit360-8204.my.salesforce.com/servlet/servlet.ImageServer?id=015o0000001C7fI&oid=00Do0000000dgVA&lastMod=1670541748000"
+       alt="The Tailored Closet & PremierGarage of Greater Washington DC" />
+</div>
+
+<div class="hero">
+  <div class="check-circle">
+    <svg viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M8 18l7 7 13-13" stroke="#4caf7d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+  </div>
+  <h1>Thank you for choosing The Tailored Closet &amp; PremierGarage of Greater Washington DC!</h1>
+  <p class="subtitle">Your contract has been received and is now under review. Here's what happens next:</p>
+</div>
+
+<div class="card">
+  <div class="steps">
+
+    <div class="step">
+      <div class="step-left"><div class="step-num">1</div><div class="step-line"></div></div>
+      <div class="step-body">
+        <h3>Contract received</h3>
+        <p>Your contract has been successfully submitted and is now in our system for review by our team.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-left"><div class="step-num">2</div><div class="step-line"></div></div>
+      <div class="step-body">
+        <h3>Deposit required</h3>
+        <p>If you have not yet paid your deposit, it is now due. See the deposit instructions below to complete your payment.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-left"><div class="step-num">3</div><div class="step-line"></div></div>
+      <div class="step-body">
+        <h3>Project review</h3>
+        <p>Once your deposit is received, your project will go into full review by our team.</p>
+      </div>
+    </div>
+
+    <div class="step">
+      <div class="step-left"><div class="step-num">4</div><div class="step-line"></div></div>
+      <div class="step-body">
+        <h3>Scheduler contact — within 5 business days</h3>
+        <p>Within <strong>5 business days</strong> of receiving your deposit, one of our Schedulers will reach out to discuss next steps and schedule your project.</p>
+      </div>
+    </div>
+
+  </div>
+
+  <div class="deposit-box">
+    <h2>Complete your deposit</h2>
+    <p style="margin-bottom:12px;">Please have the following ready before clicking the payment link below:</p>
+    <ul style="margin: 0 0 14px 18px; padding:0; font-size: clamp(13px,3vw,14px); color:#444; line-height:1.75;">
+      <li>Your <strong>deposit amount</strong>, as shown on Page 1 of your contract</li>
+      <li>Your <strong>job site address</strong></li>
+      <li>Your preferred <strong>payment method</strong> — ACH bank transfer, debit card, or credit card</li>
+    </ul>
+    <div style="background:#fff; border:1px solid #b8d0e8; border-radius:7px; padding:11px 14px; margin-bottom:18px; font-size:clamp(12px,3vw,13px); color:#555; line-height:1.6;">
+      <strong style="color:#1a3a5c;">Please note:</strong> A surcharge of up to 3% will be assessed on credit cards, which is not greater than the cost of accepting the card. Payments by credit card are not mandatory. ACH bank transfers and debit cards are also accepted with <strong>no additional charge</strong>.
+    </div>
+    <p>To pay your deposit and move your project forward, click the button below:</p>
+    <a class="pay-btn" href="https://tailoredlivingnova.mypaysimple.com/s/deposit" target="_blank" rel="noopener">
+      Pay My Deposit &rarr;
+    </a>
+  </div>
+</div>
+
+<div class="footer">
+  <strong>Questions?</strong> Contact your local Tailored Closet &amp; PremierGarage of Greater Washington DC team.<br/>
+  We look forward to bringing your project to life!
+</div>
+
+</body>
+</html>
